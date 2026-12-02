@@ -75,8 +75,22 @@ hr{
 
 .html{
     font-style: italic;
+    text-align: center;
 }
 
 .css{
     text-decoration: underline;
+    text-align: center;
+}
+
+a[target="_blank"] {
+    color: #dda15e;
+    font-weight: bold;
+}
+
+footer > h5{
+    font-size: 10px;
+    color:#fdf9db;
+    font-style: italic;
+    font-weight: bold;
 }
